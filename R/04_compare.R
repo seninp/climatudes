@@ -39,7 +39,7 @@ source("R/lib/narrative.R")   # shares ytd_standing_text() with every per-site c
 
 SITE_ORDER <- c("castanet", "paris", "lyon", "karlsruhe", "zurich", "moscow", "voronezh",
                 "hyderabad", "lalitpur",
-                "irvine", "albuquerque", "santafe", "boston", "honolulu", "noumea")
+                "irvine", "albuquerque", "santafe", "toronto", "boston", "honolulu", "noumea")
 
 load_site <- function(key) {
   env <- new.env()

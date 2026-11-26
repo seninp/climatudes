@@ -1,6 +1,6 @@
 # Climatudes — local warming, city by city
 
-**Fifteen cities, five national weather services, one method. Every city is warming.
+**Sixteen cities, five national weather services, one method. Every city is warming.
 Rainfall, taken from the same records through the same pipeline, shows nothing
 comparable: about half these cities show no trend at all, and where there is one
 it runs wetter in some places and drier in others.**
@@ -22,7 +22,7 @@ non-commercial use only (see [Licence](#licence)).
 
 <!-- BEGIN COMPARE -->
 
-## All fifteen cities, side by side
+## All sixteen cities, side by side
 
 Every chapter below uses the same variables, the same completeness rule (≥ 330 valid
 days/year) and the same trend method (least-squares on annual means). The numbers here are those
@@ -30,9 +30,9 @@ same headline figures gathered in one place, not recomputed. Two rates are given
 one over its own record, and one over 1971–2026, the longest window every
 city shares. Where they disagree, the raw ranking is partly reporting record length.
 
-![Warming rate compared across all fifteen cities, ranked fastest to slowest, with a shared-window rate alongside](outputs/compare/figures/warming_rate.png?v=a8dd989a)
+![Warming rate compared across all sixteen cities, ranked fastest to slowest, with a shared-window rate alongside](outputs/compare/figures/warming_rate.png?v=3ec83a16)
 
-<sub>Ranked by the raw rate. Paris’s record runs 97 years longer than Lalitpur’s, so two similar-looking rates can rest on very different
+<sub>Ranked by the raw rate. Toronto’s record runs 129 years longer than Lalitpur’s, so two similar-looking rates can rest on very different
 amounts of evidence — the record span and the count of complete years are in the table below.</sub>
 
 | City | Country | Record | °C/decade | 1971→ | Standing | Window ranked | Data current through |
@@ -43,6 +43,7 @@ amounts of evidence — the record span and the count of complete years are in t
 | [Castanet-Tolosan](#a-warming-climate-seen-from-castanet-tolosan) | France | 1947→2025 (79 yr, 79 complete) | **+0.34** | +0.50 | #1 of 80 — record | 2026, Jan 1 – Nov 24 · 328 d | Nov 24, 2026 |
 | [Irvine](#a-warming-climate-seen-from-irvine) | USA | 1915→2025 (111 yr, 95 complete) | **+0.27** | +0.56 | #6 of 101 | 2026, Jan 1 – Sep 30 · 273 d | Sep 30, 2026 |
 | [Lyon](#a-warming-climate-seen-from-lyon) | France | 1921→2025 (105 yr, 105 complete) | **+0.26** | +0.58 | #1 of 106 — record | 2026, Jan 1 – Nov 24 · 328 d | Nov 24, 2026 |
+| [Toronto](#a-warming-climate-seen-from-toronto) | Canada | 1841→2025 (185 yr, 185 complete) | **+0.21** | +0.28 | #20 of 186 | 2026, Jan 1 – Nov 15 · 319 d | Nov 15, 2026 |
 | [Honolulu](#a-warming-climate-seen-from-honolulu) | USA | 1950→2025 (76 yr, 76 complete) | **+0.20** | +0.17 | #17 of 84 | 2026, Jan 1 – Nov 15 · 319 d | Nov 15, 2026 |
 | [Nouméa](#a-warming-climate-seen-from-nouméa) | France | 1951→2025 (75 yr, 75 complete) | **+0.19** | +0.22 | #7 of 76 | 2026, Jan 1 – Nov 25 · 329 d | Nov 25, 2026 |
 | [Paris](#a-warming-climate-seen-from-paris) | France | 1873→2025 (153 yr, 153 complete) | **+0.18** | +0.43 | #1 of 154 — record | 2026, Jan 1 – Nov 24 · 328 d | Nov 24, 2026 |
@@ -54,7 +55,7 @@ amounts of evidence — the record span and the count of complete years are in t
 | [Santa Fe](#a-warming-climate-seen-from-santa-fe) | USA | 1874→2025 (152 yr, 138 complete) | **+0.08** | +0.09 | #1 of 145 — record | 2026, Jan 1 – Aug 31 · 243 d | Aug 31, 2026 |
 
 † Moscow and Voronezh are manually exported from Roshydromet’s AISORI-M (login-gated, no automated
-refresh), so their "current through" date lags the other thirteen sites’ automated feeds by
+refresh), so their "current through" date lags the other fourteen sites’ automated feeds by
 however long it has been since the last hand export. See each city’s own "Why only one station?"
 note below.
 
@@ -72,7 +73,7 @@ The two New Mexico rows deserve a note, because they look like a contradiction. 
 Warming rates read differently once you know whether a city sits at sea level in the tropics
 or on a high desert plateau.
 
-![The fifteen cities on a world map, each marked at its reference station](outputs/compare/figures/world_map.png?v=200a2571)
+![The sixteen cities on a world map, each marked at its reference station](outputs/compare/figures/world_map.png?v=9f20e3b5)
 
 North to south:
 
@@ -84,6 +85,7 @@ North to south:
 | [Paris](#a-warming-climate-seen-from-paris) | France | 48.8°N | 75 m | **Cfb** — temperate oceanic |
 | [Zurich](#a-warming-climate-seen-from-zurich) | Switzerland | 47.4°N | 604 m | **Cfb** — temperate oceanic |
 | [Lyon](#a-warming-climate-seen-from-lyon) | France | 45.7°N | 202 m | **Cfa** — humid subtropical |
+| [Toronto](#a-warming-climate-seen-from-toronto) | Canada | 43.7°N | 112 m | **Dfa** — humid continental, hot summer |
 | [Castanet-Tolosan](#a-warming-climate-seen-from-castanet-tolosan) | France | 43.6°N | 151 m | **Cfa** — humid subtropical |
 | [Boston](#a-warming-climate-seen-from-boston) | USA | 42.2°N | 190 m | **Dfa** — humid continental, hot summer |
 | [Santa Fe](#a-warming-climate-seen-from-santa-fe) | USA | 35.6°N | 2,059 m | **BSk** — cold semi-arid |
@@ -109,7 +111,7 @@ exact span differs by a few years where a record has gaps.
 ## How every chapter is built
 
 The comparison above is only meaningful because every city is measured the same way. That
-method is stated here once, rather than repeated in all fifteen chapters; each chapter adds only
+method is stated here once, rather than repeated in all sixteen chapters; each chapter adds only
 its own source, stations and rebuild command.
 
 - **Variables.** Minimum = `TN`, maximum = `TX`, mean = `(TN+TX)/2`, in °C;
@@ -1947,6 +1949,157 @@ comparison at the top of this page legitimate.
 
 <!-- END REPORT:santafe -->
 
+<!-- BEGIN REPORT:toronto -->
+
+## A warming climate, seen from Toronto
+
+*NOAA (National Centers for Environmental Information) daily temperature records, 1841 to 2025 — plus 2026 so far.*
+
+NOAA (National Centers for Environmental Information)’s daily records for the Toronto area are unambiguous: since
+the mid-19th century, daily minimum, maximum and mean temperatures have all risen.
+
+| Headline number | Value |
+|---|---:|
+| Warming rate, mean temperature (Toronto) | **+0.21 °C / decade** |
+| Total rise over 184 years (1841 → 2025) | **+3.8 °C** |
+| Mean of the last decade (vs 6.9 °C in 1841–1850) | **10.3 °C** |
+| Frost days per year, 1841–1850 → 2016–2025 | **144 → 99** |
+| Hot days (≥ 30 °C) per year, 1841–1850 → 2016–2025 | **5 → 17** |
+| Complete station-years analysed | **271** |
+| 2026 year-to-date (Jan 1 – Nov 15), against 185 prior years | **#20 of 186** |
+
+### The long view: annual means
+
+![Annual mean temperatures around Toronto, 1841 to 2025](outputs/toronto/figures/temperature_series.png)
+
+<sub>Annual means of daily temperatures. The thick curves are LOESS smoothings that
+highlight the climate trend; the points are annual means. The green series (Toronto Pearson Airport) is Toronto Pearson International Airport, 19 km west of downtown.</sub>
+
+At Toronto — the station with the longest record (1841→2025) — the annual
+mean temperature rises by **+0.21 °C per decade**, about **+3.8 °C** over the
+whole period. The local Toronto Pearson Airport station only covers 1938→2025. Its slope over that shorter, more recent window is steeper (+0.26 °C/decade), and so is Toronto’s over the same years (+0.18 °C/decade): recent decades warm faster, and the two differ by 0.08 °C/decade over these years — the same trend, read off a different site.
+
+
+
+### This year, against every year before it
+
+![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1841–2025 mean, with 2026 highlighted](outputs/toronto/figures/temperature_ytd.png)
+
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 15</strong> —
+shown as its departure from the 1841–2025 mean (9.5 °C): red above, blue
+below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
+the decades.</sub>
+
+Measured like-for-like over Jan 1 – Nov 15, 2026 ranks **#20 of 186** at Toronto (11.4 °C). The warmest such window on record remains 2024 (12.6 °C).
+
+> [!NOTE]
+> A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
+
+### Every year, day by day
+
+![Daily temperature climatology, every year January to December, hot years red and cold years blue](outputs/toronto/figures/temperature_climatology.png)
+
+<sub>Each thin line is a single year’s daily mean temperature from January to December
+(1840–2025, 186 years), smoothed with a centred
+<strong>3-day rolling mean</strong> (each day = the average of itself
+±1 day) to tame day-to-day jitter while keeping the shape. The dark line
+is the long-term daily normal; the bold red line is <strong>2026 so far</strong>.
+Years whose smoothed daily mean ever rose above <strong>+29 °C</strong> are
+highlighted in red and labelled; years that ever fell below
+<strong>-18 °C</strong> in blue.</sub>
+
+> [!NOTE]
+> **Hottest and coldest years.** Measured on the smoothed daily-mean curve,
+> **14** years pushed above +29 °C (first in 1900, most recently 2011 and 2013)
+> while **20** years dropped below -18 °C (first in 1855, most recently 1917 and 1934), all before 2000.
+> Years hitting both extremes: 1917.  <sub>(If the threshold is applied instead to the raw, unsmoothed daily mean, 1900, 1901, 1917, 1918, 1933, 1948, 1995 and 2005 each touch both extremes.)</sub>
+
+### The record days
+
+The single most extreme days in each station’s record. “Hottest” is the highest daily
+maximum (TX), “coldest” the lowest daily minimum (TN).
+
+| Station (record span) | Extreme | Date | Min (TN) | Max (TX) |
+|---|---|---|---:|---:|
+| Toronto <sub>1840–2026</sub> | Hottest 🔥 | 1936-07-08 | 19.4 | **40.6** |
+| Toronto <sub>1840–2026</sub> | Coldest ❄️ | 1859-01-10 | **-32.8** | -10.6 |
+| Toronto Pearson Airport <sub>1937–2026</sub> | Hottest 🔥 | 1948-08-25 | 23.3 | **38.3** |
+| Toronto Pearson Airport <sub>1937–2026</sub> | Coldest ❄️ | 1981-01-04 | **-31.3** | -12.8 |
+
+At Toronto, the all-time heat (1936-07-08) postdates the all-time cold (1859-01-10) by 77 years.
+
+> [!NOTE]
+> **Why Toronto Pearson Airport?** Toronto Pearson International Airport (stations CAN06158733 and its successor CAN06158731), 19 km west of downtown, is the city's main airport station and provides the local comparison; its record starts in 1937. The reference series, labelled “Toronto”, splices the downtown station (CAN06158350, 1840–2003) with its renamed continuation “Toronto City” (CAN06158355, 2003–2026) — same coordinates, one continuous record back to 1840. Over their one-year overlap the older ID reads 0.6 °C warmer in daily minima, a small unadjusted step.
+
+### The last decade (Toronto)
+
+| Year | Min (TN) | Max (TX) | Mean |
+|---|---:|---:|---:|
+| 2016 | 6.8 | 15.0 | **10.9** |
+| 2017 | 6.1 | 13.7 | **9.9** |
+| 2018 | 6.0 | 13.5 | **9.7** |
+| 2019 | 5.2 | 12.8 | **9.0** |
+| 2020 | 6.6 | 14.4 | **10.5** |
+| 2021 | 7.0 | 14.6 | **10.8** |
+| 2022 | 5.8 | 13.9 | **9.8** |
+| 2023 | 7.2 | 14.5 | **10.9** |
+| 2024 | 7.6 | 15.0 | **11.3** |
+| 2025 | 5.9 | 13.8 | **9.9** |
+| 2026 *(to date)* | 7.2 | 15.5 | **11.4** |
+
+### Frost days down, hot days up
+
+A degree of warming is abstract; a count of days is not. Toronto’s first
+complete decade (1841–1850) against its last (2016–2025):
+
+| Threshold days per year | 1841–1850 | 2016–2025 |
+|---|---:|---:|
+| Frost days (min < 0 °C) | 144 | **99** |
+| Hot days (max ≥ 30 °C) | 5 | **17** |
+| Very hot days (max ≥ 35 °C) | 0 | **0** |
+| Tropical nights (min ≥ 20 °C) | 2 | **21** |
+
+<sub>Counts of days per year crossing each threshold, averaged over the first and last
+complete decades of the record.</sub>
+
+### What about the rain?
+
+Temperature is only half of a climate. Over 1847–2025 (177 years),
+annual precipitation at Toronto shows **no statistically significant trend**.
+
+![Annual rainfall totals around Toronto](outputs/toronto/figures/rain_series.png)
+
+<sub>Annual total precipitation. The dashed line is Toronto’s long-term mean
+(815 mm/yr); the thick curves are LOESS smoothings. The year-to-year swings are
+large — from 593 mm (2007) to 1235 mm (1878) —
+but the long-run slope (-2 mm/decade) is flat and not significant (p = 0.16).</sub>
+
+The same daily records that carry a strong warming signal carry *no* comparable signal in how much it rains: annual totals swing widely from year to year around a flat long-run mean.
+
+![Monthly rainfall through the year at Toronto, one line per year](outputs/toronto/figures/rain_climatology.png)
+
+<sub>Rain through the year: each grey line is one year’s monthly totals, the dark line the
+long-term monthly normal, the bold blue line 2026 so far. July is the
+wettest month on average (76 mm), February the driest
+(59 mm) — but the spread between years dwarfs the seasonal cycle, which is exactly why no annual trend emerges.</sub>
+
+### Methodology
+
+Only what is specific to this city is listed here. The variables, completeness rule,
+smoothing, thresholds and trend method are the same for every city and are stated once, in
+[How every chapter is built](#how-every-chapter-is-built) — which is also what makes the
+comparison at the top of this page legitimate.
+
+- **Source.** NOAA (National Centers for Environmental Information) — GHCN-Daily — Global Historical Climatology Network, daily summaries, Ontario, Canada. Full citation
+  in [Data sources](#data-sources) below.
+- **Stations.** Toronto Pearson Airport (CAN06158731) and Toronto (CAN06158355).
+- **Rebuild this chapter.** `SITE=toronto make all` — every figure and number above is
+  regenerated from the source data on each run.
+
+<sub>Figures and numbers above are generated — edit `R/03_readme.R`, not this block.</sub>
+
+<!-- END REPORT:toronto -->
+
 <!-- BEGIN REPORT:boston -->
 
 ## A warming climate, seen from Boston
@@ -2400,7 +2553,7 @@ comparison at the top of this page legitimate.
 
 ## Data sources
 
-Each site pulls from its own national weather service. Thirteen are open data under
+Each site pulls from its own national weather service. Fourteen are open data under
 attribution-only licences. Moscow and Voronezh are **not** — Roshydromet's
 AISORI-M is a registered reference publication, personal and non-commercial use
 only, which is why their raw exports are never committed to this repository:
@@ -2419,6 +2572,7 @@ only, which is why their raw exports are never committed to this repository:
 | Irvine | NOAA — GHCN-Daily, Access Data Service v1 | `daily-summaries` (TMAX/TMIN/PRCP), stations USC00049087/044303 (spliced) + USW00093184 | U.S. Government work — no copyright restriction |
 | Albuquerque | NOAA — GHCN-Daily, Access Data Service v1 | `daily-summaries` (TMAX/TMIN/PRCP), stations USW00023050 (GSN) + USC00290225 | U.S. Government work — no copyright restriction |
 | Santa Fe | NOAA — GHCN-Daily, Access Data Service v1 | `daily-summaries` (TMAX/TMIN/PRCP), stations USC00298072/298085 (spliced) + USW00023049 | U.S. Government work — no copyright restriction |
+| Toronto | NOAA — GHCN-Daily, Access Data Service v1 | `daily-summaries` (TMAX/TMIN/PRCP), stations CAN06158350/355 (spliced) + CAN06158733/731 (spliced) | NOAA Open Data; observations originate with Environment and Climate Change Canada |
 | Boston | NOAA — GHCN-Daily, Access Data Service v1 | `daily-summaries` (TMAX/TMIN/PRCP), stations USC00190736 + USW00014739 | U.S. Government work — no copyright restriction |
 | Honolulu | NOAA — GHCN-Daily, Access Data Service v1 | `daily-summaries` (TMAX/TMIN/PRCP), stations USW00022521 + USC00516395 | U.S. Government work — no copyright restriction |
 | Nouméa | Météo-France — *Données climatologiques de base – quotidiennes* | dept. 988 (Nouvelle-Calédonie), `RR-T-Vent` daily files, same three eras | Licence Ouverte / Open Licence (Etalab 2.0) |
@@ -2451,6 +2605,8 @@ Full dataset URLs and citation text are in each site's report above and in
 | Albuquerque | `USW00023050` | Albuquerque Airport | 1931→ | Long reference — one continuous record, no splice needed; flagged by NOAA as a GSN station |
 | Santa Fe | `USW00023049` | Santa Fe Airport | 1941→ | Local station — NOAA's own GHCN-Daily archive has no digitized daily temperature for it between 1959 and 1996 |
 | Santa Fe | `USC00298085` | Santa Fe | 1874→ | Long reference — spliced with predecessor 298072 (in-town, 1874→1972) at its 1972-04-01 handoff to 298085, a few miles south |
+| Toronto | `CAN06158731` | Toronto Pearson Airport | 1937→ | Local station — Pearson International, 19 km west of downtown; spliced with predecessor CAN06158733 (1937→2013-06-13) at its 2013-06-14 handoff to CAN06158731; 1939 and 1993 fall short of the completeness rule |
+| Toronto | `CAN06158355` | Toronto | 1840→ | Long reference — downtown Toronto, spliced with predecessor CAN06158350 (1840→2003-06-30) at its 2003-07-01 handoff to CAN06158355, same coordinates; one-year overlap shows the older ID 0.6 °C warmer in daily minima, unadjusted |
 | Boston | `USW00014739` | Logan Airport | 1936→ | Local station, Boston's own first-order station on the harbor two miles east of downtown; gap-free |
 | Boston | `USC00190736` | Blue Hill Observatory | 1885→ | Long reference — the oldest continuously operating US weather observatory, same hilltop in Milton since 1885; no splice, and only 2009–2010 fall short of the completeness rule (GHCN QC flags) |
 | Honolulu | `USC00516395` | Honolulu-Moanalua | 1906→ | Local station — **rainfall only**; a valley neighbourhood between the airport and downtown, 80 complete years of the 81 it reports |
@@ -2481,6 +2637,7 @@ target town, so every pairing is a compromise. The compromises:
 | Irvine | John Wayne Airport | Gap-free, but only from 1999, against the reference series' 1915. |
 | Albuquerque | Albuquerque Foothills NE | A genuinely different microclimate, but its temperature reporting stops in June 2026. |
 | Santa Fe | Santa Fe Airport | NOAA's archive holds no digitized daily temperature for it between 1959 and 1996. |
+| Toronto | Toronto Pearson Airport | None of note — only 1939 and 1993 fall under the completeness bar; the record starts in 1937, against the reference series' 1840. |
 | Boston | Logan Airport | None — gap-free since 1936. The usual roles invert here: the in-city station is the local one, and the reference is Blue Hill Observatory, ten miles south in Milton at 190 m. |
 | Honolulu | Honolulu-Moanalua | Rainfall only. No in-town station measures temperature independently of the airport. |
 | Nouméa | Nouméa-Magenta | None — a complete, gap-free local record. |
@@ -2516,6 +2673,7 @@ climatudes/
 │   │   ├── irvine.R           Irvine: same, for NOAA GHCN-Daily
 │   │   ├── albuquerque.R      Albuquerque: same, for NOAA GHCN-Daily
 │   │   ├── santafe.R          Santa Fe: same, for NOAA GHCN-Daily
+│   │   ├── toronto.R          Toronto: same, for NOAA GHCN-Daily
 │   │   ├── boston.R           Boston: same, for NOAA GHCN-Daily
 │   │   ├── honolulu.R         Honolulu: same, for NOAA GHCN-Daily
 │   │   └── noumea.R           Nouméa: same, for Météo-France dept. 988
@@ -2523,7 +2681,7 @@ climatudes/
 │   │   ├── meteofrance.R      fetch + normalize Météo-France's format (Castanet-Tolosan, Paris, Lyon, Nouméa)
 │   │   ├── meteoswiss.R       fetch + normalize MeteoSwiss's format
 │   │   ├── dwd.R              fetch + normalize DWD's format
-│   │   ├── noaa.R             fetch + normalize NOAA GHCN-Daily's format (Irvine, Albuquerque, Santa Fe, Boston, Honolulu)
+│   │   ├── noaa.R             fetch + normalize NOAA GHCN-Daily's format (Irvine, Albuquerque, Santa Fe, Toronto, Boston, Honolulu)
 │   │   ├── ghcn_iem.R         homogenize two open feeds of one station (Hyderabad, Lalitpur)
 │   │   └── meteoru.R          read (not fetch) a manual AISORI-M export (Moscow, Voronezh)
 │   ├── 00_prepare_data.R      generic: dispatches to R/sources/<site's source>.R
@@ -2583,7 +2741,7 @@ where the fetch logic lives (`R/sources/<source>.R`) rather than repeated here:
 - **DWD** (Karlsruhe) — one zip per station/period; the historical zip's
   filename embeds its own date range and shifts over time, so it is discovered
   from a live directory listing rather than hardcoded.
-- **NOAA GHCN-Daily** (Irvine, Albuquerque, Santa Fe, Boston, Honolulu) — the tokenless Access Data Service
+- **NOAA GHCN-Daily** (Irvine, Albuquerque, Santa Fe, Toronto, Boston, Honolulu) — the tokenless Access Data Service
   v1 (`ncei.noaa.gov/access/services/data/v1`), one CSV request per station
   covering its whole history; no historical/recent split needed, since a
   station's full record is a few hundred KB either way.
@@ -2678,6 +2836,8 @@ Grouped by provider, since the licence follows the source rather than the city:
 - Karlsruhe © DWD (Deutscher Wetterdienst), *Creative Commons BY 4.0*.
 - Irvine, Albuquerque, Santa Fe, Boston and Honolulu — NOAA / NCEI GHCN-Daily,
   U.S. Government work, no copyright restriction.
+- Toronto — NOAA / NCEI GHCN-Daily (NOAA Open Data); the Canadian observations
+  originate with Environment and Climate Change Canada.
 - Hyderabad and Lalitpur — NOAA / NCEI GHCN-Daily (U.S. Government work, no
   copyright restriction) combined with the Iowa Environmental Mesonet ASOS
   archive (Iowa State University, open data, attribution requested).
