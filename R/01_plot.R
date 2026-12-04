@@ -60,7 +60,16 @@ annual_all <- dat[, .(
   TMEAN = mean(TNTXM, na.rm = TRUE)
 ), by = .(station, year)]
 
-annual_all[, complete := n_tn >= MIN_DAYS & n_tx >= MIN_DAYS & n_tm >= MIN_DAYS]
+# A year still being observed is not complete, however many days it holds. From
+# late November it passes MIN_DAYS, and its mean would then enter the trend
+# without December. A station's last year counts only once its record reaches
+# Dec 31 (Moscow's export ends 2025-12-31, so its 2025 does count).
+last_obs  <- dat[, .(last = max(AAAAMMJJ)), by = station]
+open_keys <- last_obs[last %% 10000L < 1231L, paste(station, last %/% 10000L)]
+year_open <- function(station, year) paste(station, year) %in% open_keys
+
+annual_all[, complete := n_tn >= MIN_DAYS & n_tx >= MIN_DAYS & n_tm >= MIN_DAYS &
+                         !year_open(station, year)]
 setorder(annual_all, station, year)
 
 # The in-progress (usually partial) year, e.g. 2026 — defined ONCE here, from the
@@ -673,7 +682,7 @@ ext_ann <- tb[, .(
   vhot  = sum(TX >= VHOT_TX,   na.rm = TRUE),
   trop  = sum(TN >= TROPNIGHT, na.rm = TRUE),
   n     = sum(!is.na(TNTXM))
-), by = year][n >= MIN_DAYS]
+), by = year][n >= MIN_DAYS & !year_open(CLIMATOLOGY_STATION, year)]
 setorder(ext_ann, year)
 edec1 <- ext_ann[year <= min(year) + 9]   # first complete decade
 edec2 <- ext_ann[year >= max(year) - 9]   # last complete decade
@@ -740,7 +749,7 @@ mm_label <- function(x) paste0(format(x, trim = TRUE, big.mark = ","), " mm")
 
 rain <- dat[!is.na(RR)]
 rain_ann_all <- rain[, .(total = sum(RR), n = .N), by = .(station, year)]
-rain_ann_all[, complete := n >= MIN_DAYS]
+rain_ann_all[, complete := n >= MIN_DAYS & !year_open(station, year)]
 setorder(rain_ann_all, station, year)
 rain_ann <- rain_ann_all[complete == TRUE]
 fwrite(rain_ann_all[complete == TRUE | year == cur_year],
