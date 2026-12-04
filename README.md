@@ -27,32 +27,32 @@ non-commercial use only (see [Licence](#licence)).
 Every chapter below uses the same variables, the same completeness rule (≥ 330 valid
 days/year) and the same trend method (least-squares on annual means). The numbers here are those
 same headline figures gathered in one place, not recomputed. Two rates are given per city: the raw
-one over its own record, and one over 1971–2026, the longest window every
+one over its own record, and one over 1971–2025, the longest window every
 city shares. Where they disagree, the raw ranking is partly reporting record length.
 
-![Warming rate compared across all sixteen cities, ranked fastest to slowest, with a shared-window rate alongside](outputs/compare/figures/warming_rate.png?v=3ec83a16)
+![Warming rate compared across all sixteen cities, ranked fastest to slowest, with a shared-window rate alongside](outputs/compare/figures/warming_rate.png?v=9b50d1ad)
 
-<sub>Ranked by the raw rate. Toronto’s record runs 129 years longer than Lalitpur’s, so two similar-looking rates can rest on very different
+<sub>Ranked by the raw rate. Toronto’s record runs 130 years longer than Lalitpur’s, so two similar-looking rates can rest on very different
 amounts of evidence — the record span and the count of complete years are in the table below.</sub>
 
 | City | Country | Record | °C/decade | 1971→ | Standing | Window ranked | Data current through |
 |---|---|---:|---:|---:|---|---|---|
 | [Voronezh](#a-warming-climate-seen-from-voronezh) | Russia | 1940→2025 (86 yr, 82 complete) | **+0.46** | +0.60 | #55 of 84 | 2026, Jan 1 – Feb 28 · 59 d | Feb 28, 2026 † |
-| [Lalitpur](#a-warming-climate-seen-from-lalitpur) | Nepal | 1971→2026 (56 yr, 45 complete) | **+0.42** | +0.42 | #5 of 45 | 2026, Jan 1 – Nov 26 · 330 d | Nov 26, 2026 |
+| [Lalitpur](#a-warming-climate-seen-from-lalitpur) | Nepal | 1971→2025 (55 yr, 44 complete) | **+0.41** | +0.41 | #5 of 45 | 2026, Jan 1 – Dec 4 · 338 d | Dec 4, 2026 |
 | [Moscow](#a-warming-climate-seen-from-moscow) | Russia | 1949→2025 (77 yr, 77 complete) | **+0.39** | +0.49 | #1 of 77 — record | 2025, full year | Dec 31, 2025 † |
-| [Castanet-Tolosan](#a-warming-climate-seen-from-castanet-tolosan) | France | 1947→2025 (79 yr, 79 complete) | **+0.34** | +0.50 | #1 of 80 — record | 2026, Jan 1 – Nov 24 · 328 d | Nov 24, 2026 |
-| [Irvine](#a-warming-climate-seen-from-irvine) | USA | 1915→2025 (111 yr, 95 complete) | **+0.27** | +0.56 | #6 of 101 | 2026, Jan 1 – Sep 30 · 273 d | Sep 30, 2026 |
-| [Lyon](#a-warming-climate-seen-from-lyon) | France | 1921→2025 (105 yr, 105 complete) | **+0.26** | +0.58 | #1 of 106 — record | 2026, Jan 1 – Nov 24 · 328 d | Nov 24, 2026 |
-| [Toronto](#a-warming-climate-seen-from-toronto) | Canada | 1841→2025 (185 yr, 185 complete) | **+0.21** | +0.28 | #20 of 186 | 2026, Jan 1 – Nov 15 · 319 d | Nov 15, 2026 |
-| [Honolulu](#a-warming-climate-seen-from-honolulu) | USA | 1950→2025 (76 yr, 76 complete) | **+0.20** | +0.17 | #17 of 84 | 2026, Jan 1 – Nov 15 · 319 d | Nov 15, 2026 |
-| [Nouméa](#a-warming-climate-seen-from-nouméa) | France | 1951→2025 (75 yr, 75 complete) | **+0.19** | +0.22 | #7 of 76 | 2026, Jan 1 – Nov 25 · 329 d | Nov 25, 2026 |
-| [Paris](#a-warming-climate-seen-from-paris) | France | 1873→2025 (153 yr, 153 complete) | **+0.18** | +0.43 | #1 of 154 — record | 2026, Jan 1 – Nov 24 · 328 d | Nov 24, 2026 |
-| [Albuquerque](#a-warming-climate-seen-from-albuquerque) | USA | 1932→2025 (94 yr, 94 complete) | **+0.18** | +0.38 | #1 of 95 — record | 2026, Jan 1 – Nov 15 · 319 d | Nov 15, 2026 |
-| [Zurich](#a-warming-climate-seen-from-zurich) | Switzerland | 1882→2025 (144 yr, 143 complete) | **+0.18** | +0.47 | #1 of 144 — record | 2026, Jan 1 – Nov 25 · 329 d | Nov 25, 2026 |
-| [Hyderabad](#a-warming-climate-seen-from-hyderabad) | India | 1958→2026 (69 yr, 51 complete) | **+0.18** | +0.17 | #10 of 56 | 2026, Jan 1 – Nov 26 · 330 d | Nov 26, 2026 |
-| [Boston](#a-warming-climate-seen-from-boston) | USA | 1885→2025 (141 yr, 139 complete) | **+0.14** | +0.33 | #14 of 141 | 2026, Jan 1 – Nov 15 · 319 d | Nov 15, 2026 |
-| [Karlsruhe](#a-warming-climate-seen-from-karlsruhe) | Germany | 1876→2025 (150 yr, 148 complete) | **+0.14** | +0.29 | #2 of 149 | 2026, Jan 1 – Nov 25 · 329 d | Nov 25, 2026 |
-| [Santa Fe](#a-warming-climate-seen-from-santa-fe) | USA | 1874→2025 (152 yr, 138 complete) | **+0.08** | +0.09 | #1 of 145 — record | 2026, Jan 1 – Aug 31 · 243 d | Aug 31, 2026 |
+| [Castanet-Tolosan](#a-warming-climate-seen-from-castanet-tolosan) | France | 1947→2025 (79 yr, 79 complete) | **+0.34** | +0.50 | #1 of 80 — record | 2026, Jan 1 – Dec 2 · 336 d | Dec 2, 2026 |
+| [Irvine](#a-warming-climate-seen-from-irvine) | USA | 1915→2025 (111 yr, 95 complete) | **+0.27** | +0.56 | #4 of 99 | 2026, Jan 1 – Oct 31 · 304 d | Oct 31, 2026 |
+| [Lyon](#a-warming-climate-seen-from-lyon) | France | 1921→2025 (105 yr, 105 complete) | **+0.26** | +0.58 | #1 of 106 — record | 2026, Jan 1 – Dec 2 · 336 d | Dec 2, 2026 |
+| [Toronto](#a-warming-climate-seen-from-toronto) | Canada | 1841→2025 (185 yr, 185 complete) | **+0.21** | +0.28 | #14 of 186 | 2026, Jan 1 – Nov 26 · 330 d | Nov 26, 2026 |
+| [Honolulu](#a-warming-climate-seen-from-honolulu) | USA | 1950→2025 (76 yr, 76 complete) | **+0.20** | +0.17 | #16 of 84 | 2026, Jan 1 – Nov 22 · 326 d | Nov 22, 2026 |
+| [Nouméa](#a-warming-climate-seen-from-nouméa) | France | 1951→2025 (75 yr, 75 complete) | **+0.19** | +0.22 | #7 of 76 | 2026, Jan 1 – Dec 3 · 337 d | Dec 3, 2026 |
+| [Paris](#a-warming-climate-seen-from-paris) | France | 1873→2025 (153 yr, 153 complete) | **+0.18** | +0.43 | #1 of 154 — record | 2026, Jan 1 – Dec 2 · 336 d | Dec 2, 2026 |
+| [Albuquerque](#a-warming-climate-seen-from-albuquerque) | USA | 1932→2025 (94 yr, 94 complete) | **+0.18** | +0.38 | #1 of 95 — record | 2026, Jan 1 – Nov 22 · 326 d | Nov 22, 2026 |
+| [Zurich](#a-warming-climate-seen-from-zurich) | Switzerland | 1882→2025 (144 yr, 143 complete) | **+0.18** | +0.47 | #1 of 144 — record | 2026, Jan 1 – Dec 3 · 337 d | Dec 3, 2026 |
+| [Hyderabad](#a-warming-climate-seen-from-hyderabad) | India | 1958→2025 (68 yr, 50 complete) | **+0.17** | +0.16 | #10 of 56 | 2026, Jan 1 – Dec 4 · 338 d | Dec 4, 2026 |
+| [Boston](#a-warming-climate-seen-from-boston) | USA | 1885→2025 (141 yr, 139 complete) | **+0.14** | +0.33 | #13 of 141 | 2026, Jan 1 – Nov 27 · 331 d | Nov 27, 2026 |
+| [Karlsruhe](#a-warming-climate-seen-from-karlsruhe) | Germany | 1876→2025 (150 yr, 148 complete) | **+0.14** | +0.29 | #1 of 149 — record | 2026, Jan 1 – Dec 3 · 337 d | Dec 3, 2026 |
+| [Santa Fe](#a-warming-climate-seen-from-santa-fe) | USA | 1874→2025 (152 yr, 138 complete) | **+0.08** | +0.09 | #1 of 143 — record | 2026, Jan 1 – Oct 24 · 297 d | Oct 24, 2026 |
 
 † Moscow and Voronezh are manually exported from Roshydromet’s AISORI-M (login-gated, no automated
 refresh), so their "current through" date lags the other fourteen sites’ automated feeds by
@@ -60,11 +60,11 @@ however long it has been since the last hand export. See each city’s own "Why 
 note below.
 
 Each row names the window its standing is measured over, because the rows do not all make the same
-claim. The windows run from Voronezh’s 59 days (Jan 1 – Feb 28) through Santa Fe’s 243 to the 328 or so most sites reach, and Moscow’s row ranks a complete, already-finished 2025.
+claim. The windows run from Voronezh’s 59 days (Jan 1 – Feb 28) through Santa Fe’s 297 to the 336 or so most sites reach, and Moscow’s row ranks a complete, already-finished 2025.
 A rank is comparable **within** a city — the same calendar window against that city’s own history —
 but not across cities. Standardising every site to the shortest window they share reorders the
 standings substantially, and several cities holding a "record" badge here do not hold one there:
-a January-to-May mean and a January-to-August mean are different statistics. A "#55 of 84" over 59 days is not the same kind of statement as a 328-day "#1 of 80".
+a January-to-May mean and a January-to-August mean are different statistics. A "#55 of 84" over 59 days is not the same kind of statement as a 336-day "#1 of 80".
 
 The two New Mexico rows deserve a note, because they look like a contradiction. Santa Fe and Albuquerque sit about 90 km apart in the same high-desert climate, yet Santa Fe warms at +0.08 °C/decade against Albuquerque's +0.18. Record length is not the explanation — over the shared 1971-onward window they are still +0.09 and +0.38. The difference is in the stations: Santa Fe's daily minima have *fallen* while its maxima rose, widening the gap between day and night, which is the opposite of the greenhouse signature and a known symptom of station history (a site move, a change in reading time) in a record that has not been homogenised. GHCN-Daily is raw. Read the slowest bar on this chart as a measurement result, not as evidence that Santa Fe is barely warming; its own airport station, and its neighbour here, both give roughly +0.2. See Santa Fe's chapter for the numbers.
 
@@ -93,7 +93,7 @@ North to south:
 | [Irvine](#a-warming-climate-seen-from-irvine) | USA | 33.7°N | 165 m | **BSh** — hot semi-arid |
 | [Lalitpur](#a-warming-climate-seen-from-lalitpur) | Nepal | 27.7°N | 1,337 m | **Cwa** — humid subtropical, dry winter |
 | [Honolulu](#a-warming-climate-seen-from-honolulu) | USA | 21.3°N | 2 m | **BSh** — hot semi-arid |
-| [Hyderabad](#a-warming-climate-seen-from-hyderabad) | India | 17.4°N | 527 m | **BSh** — hot semi-arid |
+| [Hyderabad](#a-warming-climate-seen-from-hyderabad) | India | 17.4°N | 527 m | **BSh** — hot semi-arid ‡ |
 | [Nouméa](#a-warming-climate-seen-from-nouméa) | France | 22.3°S | 69 m | **As** — tropical savanna, dry summer |
 
 Latitude and elevation are the **reference station's**, not the city centre's: they are where the
@@ -106,7 +106,7 @@ has two consequences worth stating. It describes **the station**, not the city: 
 on the dry leeward side of Oʻahu, classifies drier than windward Honolulu would. And the 30 years are each station's most recent 30 *complete* ones, so the
 exact span differs by a few years where a record has gaps.
 
-‡ Within one baseline period of a class boundary, so reference works using a different 30-year normal may place these differently: Voronezh (hot/warm summer); Albuquerque (steppe/desert). Köppen classes are hard thresholds, not gradients.
+‡ Within one baseline period of a class boundary, so reference works using a different 30-year normal may place these differently: Voronezh (hot/warm summer); Hyderabad (arid/humid); Albuquerque (steppe/desert). Köppen classes are hard thresholds, not gradients.
 
 ## How every chapter is built
 
@@ -167,7 +167,7 @@ the mid-20th century, daily minimum, maximum and mean temperatures have all rise
 | Frost days per year, 1947–1956 → 2016–2025 | **46 → 18** |
 | Hot days (≥ 30 °C) per year, 1947–1956 → 2016–2025 | **24 → 47** |
 | Complete station-years analysed | **101** |
-| 2026 year-to-date (Jan 1 – Nov 24), against 79 prior years | **#1 of 80 — record** |
+| 2026 year-to-date (Jan 1 – Dec 2), against 79 prior years | **#1 of 80 — record** |
 
 ### The long view: annual means
 
@@ -186,12 +186,12 @@ whole period. The local Auzeville-Tolosane-INRAE station only covers 2004→2025
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1947–2025 mean, with 2026 the largest bar](outputs/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 24</strong> —
-shown as its departure from the 1947–2025 mean (14.4 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Dec 2</strong> —
+shown as its departure from the 1947–2025 mean (14.2 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades — and 2026 is the tallest of all.</sub>
 
-Measured like-for-like, **2026 is the warmest Jan 1 – Nov 24 in 80 years** at Toulouse-Blagnac: **17.5 °C** — +0.4 °C above the previous record (2022, 17.1 °C) and **+3.1 °C above the 1947–2025 mean** (14.4 °C).
+Measured like-for-like, **2026 is the warmest Jan 1 – Dec 2 in 80 years** at Toulouse-Blagnac: **17.2 °C** — +0.3 °C above the previous record (2022, 16.9 °C) and **+3.0 °C above the 1947–2025 mean** (14.2 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -246,7 +246,7 @@ At Toulouse-Blagnac, the all-time heat (2023-08-23) postdates the all-time cold 
 | 2023 | 10.7 | 20.8 | **15.7** |
 | 2024 | 10.5 | 19.6 | **15.1** |
 | 2025 | 10.7 | 20.6 | **15.6** |
-| 2026 *(to date)* | 12.2 | 22.8 | **17.5** |
+| 2026 *(to date)* | 12.0 | 22.5 | **17.2** |
 
 ### Frost days down, hot days up
 
@@ -318,7 +318,7 @@ the late 19th century, daily minimum, maximum and mean temperatures have all ris
 | Frost days per year, 1873–1882 → 2016–2025 | **55 → 15** |
 | Hot days (≥ 30 °C) per year, 1873–1882 → 2016–2025 | **8 → 20** |
 | Complete station-years analysed | **198** |
-| 2026 year-to-date (Jan 1 – Nov 24), against 153 prior years | **#1 of 154 — record** |
+| 2026 year-to-date (Jan 1 – Dec 2), against 153 prior years | **#1 of 154 — record** |
 
 ### The long view: annual means
 
@@ -337,12 +337,12 @@ whole period. The local Paris-Luxembourg station only covers 1978→2025. Its sl
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1873–2025 mean, with 2026 the largest bar](outputs/paris/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 24</strong> —
-shown as its departure from the 1873–2025 mean (12.4 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Dec 2</strong> —
+shown as its departure from the 1873–2025 mean (12.2 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades — and 2026 is the tallest of all.</sub>
 
-Measured like-for-like, **2026 is the warmest Jan 1 – Nov 24 in 154 years** at Paris-Montsouris: **16.0 °C** — +0.8 °C above the previous record (2022, 15.2 °C) and **+3.6 °C above the 1873–2025 mean** (12.4 °C).
+Measured like-for-like, **2026 is the warmest Jan 1 – Dec 2 in 154 years** at Paris-Montsouris: **15.7 °C** — +0.7 °C above the previous record (2022, 15.0 °C) and **+3.5 °C above the 1873–2025 mean** (12.2 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -397,7 +397,7 @@ At Paris-Montsouris, the all-time heat (2019-07-25) postdates the all-time cold 
 | 2023 | 10.5 | 18.0 | **14.3** |
 | 2024 | 10.1 | 17.0 | **13.6** |
 | 2025 | 9.9 | 17.8 | **13.8** |
-| 2026 *(to date)* | 11.5 | 20.5 | **16.0** |
+| 2026 *(to date)* | 11.3 | 20.2 | **15.7** |
 
 ### Frost days down, hot days up
 
@@ -469,7 +469,7 @@ the early 20th century, daily minimum, maximum and mean temperatures have all ri
 | Frost days per year, 1921–1930 → 2016–2025 | **64 → 33** |
 | Hot days (≥ 30 °C) per year, 1921–1930 → 2016–2025 | **19 → 48** |
 | Complete station-years analysed | **155** |
-| 2026 year-to-date (Jan 1 – Nov 24), against 105 prior years | **#1 of 106 — record** |
+| 2026 year-to-date (Jan 1 – Dec 2), against 105 prior years | **#1 of 106 — record** |
 
 ### The long view: annual means
 
@@ -488,12 +488,12 @@ whole period. The local Lyon-Saint-Exupéry station only covers 1976→2025. Its
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1921–2025 mean, with 2026 the largest bar](outputs/lyon/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 24</strong> —
-shown as its departure from the 1921–2025 mean (13.0 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Dec 2</strong> —
+shown as its departure from the 1921–2025 mean (12.8 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades — and 2026 is the tallest of all.</sub>
 
-Measured like-for-like, **2026 is the warmest Jan 1 – Nov 24 in 106 years** at Lyon-Bron: **16.1 °C** — +0.6 °C above the previous record (2022, 15.5 °C) and **+3.1 °C above the 1921–2025 mean** (13.0 °C).
+Measured like-for-like, **2026 is the warmest Jan 1 – Dec 2 in 106 years** at Lyon-Bron: **15.9 °C** — +0.6 °C above the previous record (2022, 15.3 °C) and **+3.1 °C above the 1921–2025 mean** (12.8 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -548,7 +548,7 @@ At Lyon-Bron, the all-time heat (2023-08-24) postdates the all-time cold (1938-1
 | 2023 | 9.3 | 19.7 | **14.5** |
 | 2024 | 9.4 | 18.5 | **14.0** |
 | 2025 | 9.0 | 18.8 | **13.9** |
-| 2026 *(to date)* | 10.3 | 21.9 | **16.1** |
+| 2026 *(to date)* | 10.2 | 21.5 | **15.9** |
 
 ### Frost days down, hot days up
 
@@ -620,7 +620,7 @@ the late 19th century, daily minimum, maximum and mean temperatures have all ris
 | Frost days per year, 1876–1885 → 2016–2025 | **67 → 59** |
 | Hot days (≥ 30 °C) per year, 1876–1885 → 2016–2025 | **7 → 26** |
 | Complete station-years analysed | **148** |
-| 2026 year-to-date (Jan 1 – Nov 25), against 148 prior years | **#2 of 149** |
+| 2026 year-to-date (Jan 1 – Dec 3), against 148 prior years | **#1 of 149 — record** |
 
 ### The long view: annual means
 
@@ -637,14 +637,14 @@ whole period. Karlsruhe-Wolfartsweier carries no temperature record; Rheinstette
 
 ### This year, against every year before it
 
-![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1876–2025 mean, with 2026 highlighted](outputs/karlsruhe/figures/temperature_ytd.png)
+![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1876–2025 mean, with 2026 the largest bar](outputs/karlsruhe/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 25</strong> —
-shown as its departure from the 1876–2025 mean (11.4 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Dec 3</strong> —
+shown as its departure from the 1876–2025 mean (11.2 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
-the decades.</sub>
+the decades — and 2026 is the tallest of all.</sub>
 
-Measured like-for-like over Jan 1 – Nov 25, 2026 ranks **#2 of 149** at Rheinstetten (13.6 °C). The warmest such window on record remains 2023 (13.6 °C).
+Measured like-for-like, **2026 is the warmest Jan 1 – Dec 3 in 149 years** at Rheinstetten: **13.3 °C** — +0.0 °C above the previous record (2023, 13.3 °C) and **+2.1 °C above the 1876–2025 mean** (11.2 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -697,7 +697,7 @@ At Rheinstetten, the all-time heat (2026-06-27) postdates the all-time cold (194
 | 2023 | 7.9 | 17.6 | **12.8** |
 | 2024 | 7.7 | 16.9 | **12.3** |
 | 2025 | 6.3 | 17.0 | **11.6** |
-| 2026 *(to date)* | 7.5 | 19.7 | **13.6** |
+| 2026 *(to date)* | 7.3 | 19.3 | **13.3** |
 
 ### Frost days down, hot days up
 
@@ -769,7 +769,7 @@ the late 19th century, daily minimum, maximum and mean temperatures have all ris
 | Frost days per year, 1882–1891 → 2016–2025 | **111 → 61** |
 | Hot days (≥ 30 °C) per year, 1882–1891 → 2016–2025 | **4 → 12** |
 | Complete station-years analysed | **190** |
-| 2026 year-to-date (Jan 1 – Nov 25), against 143 prior years | **#1 of 144 — record** |
+| 2026 year-to-date (Jan 1 – Dec 3), against 143 prior years | **#1 of 144 — record** |
 
 ### The long view: annual means
 
@@ -788,12 +788,12 @@ whole period. The local Zürich-Affoltern station only covers 1979→2025. Its s
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1882–2025 mean, with 2026 the largest bar](outputs/zurich/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 25</strong> —
-shown as its departure from the 1882–2025 mean (9.9 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Dec 3</strong> —
+shown as its departure from the 1882–2025 mean (9.7 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades — and 2026 is the tallest of all.</sub>
 
-Measured like-for-like, **2026 is the warmest Jan 1 – Nov 25 in 144 years** at Zürich-Fluntern: **13.1 °C** — +0.3 °C above the previous record (2022, 12.8 °C) and **+3.2 °C above the 1882–2025 mean** (9.9 °C).
+Measured like-for-like, **2026 is the warmest Jan 1 – Dec 3 in 144 years** at Zürich-Fluntern: **12.8 °C** — +0.2 °C above the previous record (2022, 12.6 °C) and **+3.1 °C above the 1882–2025 mean** (9.7 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -848,7 +848,7 @@ At Zürich-Fluntern, the all-time heat (2026-06-27) postdates the all-time cold 
 | 2023 | 7.8 | 15.8 | **11.8** |
 | 2024 | 7.7 | 15.0 | **11.4** |
 | 2025 | 7.0 | 14.9 | **11.0** |
-| 2026 *(to date)* | 8.4 | 17.8 | **13.1** |
+| 2026 *(to date)* | 8.1 | 17.5 | **12.8** |
 
 ### Frost days down, hot days up
 
@@ -1204,57 +1204,57 @@ comparison at the top of this page legitimate.
 
 ## A warming climate, seen from Hyderabad
 
-*NOAA GHCN-Daily and the Iowa Environmental Mesonet daily temperature records, 1958 to 2026.*
+*NOAA GHCN-Daily and the Iowa Environmental Mesonet daily temperature records, 1958 to 2025 — plus 2026 so far.*
 
 NOAA GHCN-Daily and the Iowa Environmental Mesonet’s daily records for the Hyderabad area are unambiguous: since
 the mid-20th century, daily minimum, maximum and mean temperatures have all risen.
 
 | Headline number | Value |
 |---|---:|
-| Warming rate, mean temperature (Hyderabad-Begumpet) | **+0.18 °C / decade** |
-| Total rise over 68 years (1958 → 2026) | **+1.2 °C** |
+| Warming rate, mean temperature (Hyderabad-Begumpet) | **+0.17 °C / decade** |
+| Total rise over 67 years (1958 → 2025) | **+1.1 °C** |
 | Mean of the last decade (vs 26.0 °C in 1958–1967) | **27.2 °C** |
-| Frost days per year, 1958–1967 → 2017–2026 | **0 → 0** |
-| Hot days (≥ 30 °C) per year, 1958–1967 → 2017–2026 | **230 → 301** |
-| Complete station-years analysed | **51** |
-| 2026 year-to-date (Jan 1 – Nov 26), against 55 prior years | **#10 of 56** |
+| Frost days per year, 1958–1967 → 2016–2025 | **0 → 0** |
+| Hot days (≥ 30 °C) per year, 1958–1967 → 2016–2025 | **230 → 305** |
+| Complete station-years analysed | **50** |
+| 2026 year-to-date (Jan 1 – Dec 4), against 55 prior years | **#10 of 56** |
 
 ### The long view: annual means
 
-![Annual mean temperatures around Hyderabad, 1958 to 2026](outputs/hyderabad/figures/temperature_series.png)
+![Annual mean temperatures around Hyderabad, 1958 to 2025](outputs/hyderabad/figures/temperature_series.png)
 
 <sub>Annual means of daily temperatures. The thick curves are LOESS smoothings that
 highlight the climate trend; the points are annual means.</sub>
 
-At Hyderabad-Begumpet — the station with the longest record (1958→2026) — the annual
-mean temperature rises by **+0.18 °C per decade**, about **+1.2 °C** over the
+At Hyderabad-Begumpet — the station with the longest record (1958→2025) — the annual
+mean temperature rises by **+0.17 °C per decade**, about **+1.1 °C** over the
 whole period. This site has no second station — Hyderabad-Begumpet alone provides the temperature trend and the daily climatology.
 
+One caveat specific to this station: its daily minima have *fallen* (-0.02 °C/decade) while its maxima rose (+0.36 °C/decade), widening the average gap between day and night by 1.3 °C over the record. Greenhouse warming narrows that gap, minima rising fastest; a widening gap usually means something about the station changed — a move, or a shift in reading time — and these are raw observations, not a homogenised series. Treat this city's headline rate with more caution than the others here, and see the note below on which station this series is.
 
-
-### 2026, against every year before it
+### This year, against every year before it
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1958–2025 mean, with 2026 highlighted](outputs/hyderabad/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 26</strong> —
-shown as its departure from the 1958–2025 mean (27.3 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Dec 4</strong> —
+shown as its departure from the 1958–2025 mean (27.2 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades.</sub>
 
-Measured like-for-like over Jan 1 – Nov 26, 2026 ranks **#10 of 56** at Hyderabad-Begumpet (27.8 °C). The warmest such window on record remains 2019 (28.7 °C).
+Measured like-for-like over Jan 1 – Dec 4, 2026 ranks **#10 of 56** at Hyderabad-Begumpet (27.7 °C). The warmest such window on record remains 2019 (28.6 °C).
 
 > [!NOTE]
-> 2026 is Hyderabad-Begumpet's most recent complete year — this export has no 2027 data yet, so it is plotted as a solid point like every other complete year, not as a hollow "to date" marker.
+> A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
 
 ### Every year, day by day
 
 ![Daily temperature climatology, every year January to December, hot years red and cold years blue](outputs/hyderabad/figures/temperature_climatology.png)
 
 <sub>Each thin line is a single year’s daily mean temperature from January to December
-(1957–2026, 58 years), smoothed with a centred
+(1957–2025, 57 years), smoothed with a centred
 <strong>3-day rolling mean</strong> (each day = the average of itself
 ±1 day) to tame day-to-day jitter while keeping the shape. The dark line
-is the long-term daily normal; the bold red line is <strong>2026</strong>.
+is the long-term daily normal; the bold red line is <strong>2026 so far</strong>.
 Years whose smoothed daily mean ever rose above <strong>+37 °C</strong> are
 highlighted in red and labelled; years that ever fell below
 <strong>+18 °C</strong> in blue.</sub>
@@ -1284,6 +1284,7 @@ At Hyderabad-Begumpet, the all-time heat (2013-05-22) postdates the all-time col
 
 | Year | Min (TN) | Max (TX) | Mean |
 |---|---:|---:|---:|
+| 2016 | 19.8 | 34.9 | **27.3** |
 | 2017 | 20.2 | 34.7 | **27.5** |
 | 2018 | 20.9 | 34.2 | **27.6** |
 | 2019 | 22.0 | 34.4 | **28.2** |
@@ -1293,22 +1294,22 @@ At Hyderabad-Begumpet, the all-time heat (2013-05-22) postdates the all-time col
 | 2023 | 20.9 | 33.0 | **26.9** |
 | 2024 | 22.0 | 33.5 | **27.8** |
 | 2025 | 20.3 | 32.6 | **26.5** |
-| 2026 | 21.9 | 33.8 | **27.8** |
+| 2026 *(to date)* | 21.8 | 33.7 | **27.7** |
 
 ### Frost days at zero, hot days up
 
 A degree of warming is abstract; a count of days is not. Hyderabad-Begumpet’s first
-complete decade (1958–1967) against its last (2017–2026):
+complete decade (1958–1967) against its last (2016–2025):
 
-| Threshold days per year | 1958–1967 | 2017–2026 |
+| Threshold days per year | 1958–1967 | 2016–2025 |
 |---|---:|---:|
 | Frost days (min < 0 °C) | 0 | **0** |
-| Hot days (max ≥ 30 °C) | 230 | **301** |
-| Very hot days (max ≥ 35 °C) | 93 | **108** |
-| Tropical nights (min ≥ 20 °C) | 237 | **242** |
+| Hot days (max ≥ 30 °C) | 230 | **305** |
+| Very hot days (max ≥ 35 °C) | 93 | **111** |
+| Tropical nights (min ≥ 20 °C) | 237 | **239** |
 
 <sub>Counts of days per year crossing each threshold, averaged over the first and last
-complete decades of the record. There was never a frost season here to retreat; the change shows up entirely on the hot side of the ledger. Read the hot-day jump with care here: 21% of recent days come within 1 °C of the 30 °C line, so the count amplifies what is really a +1.8 °C shift in the average daily maximum.</sub>
+complete decades of the record. There was never a frost season here to retreat; the change shows up entirely on the hot side of the ledger. Read the hot-day jump with care here: 21% of recent days come within 1 °C of the 30 °C line, so the count amplifies what is really a +1.9 °C shift in the average daily maximum.</sub>
 
 ### What about the rain?
 
@@ -1352,57 +1353,57 @@ comparison at the top of this page legitimate.
 
 ## A warming climate, seen from Lalitpur
 
-*NOAA GHCN-Daily and the Iowa Environmental Mesonet daily temperature records, 1971 to 2026.*
+*NOAA GHCN-Daily and the Iowa Environmental Mesonet daily temperature records, 1971 to 2025 — plus 2026 so far.*
 
 NOAA GHCN-Daily and the Iowa Environmental Mesonet’s daily records for the Lalitpur area are unambiguous: since
 the late 20th century, daily minimum, maximum and mean temperatures have all risen.
 
 | Headline number | Value |
 |---|---:|
-| Warming rate, mean temperature (Kathmandu Airport) | **+0.42 °C / decade** |
-| Total rise over 55 years (1971 → 2026) | **+2.3 °C** |
-| Mean of the last decade (vs 17.8 °C in 1971–1980) | **19.8 °C** |
-| Frost days per year, 1971–1980 → 2017–2026 | **11 → 0** |
-| Hot days (≥ 30 °C) per year, 1971–1980 → 2017–2026 | **13 → 76** |
-| Complete station-years analysed | **45** |
-| 2026 year-to-date (Jan 1 – Nov 26), against 44 prior years | **#5 of 45** |
+| Warming rate, mean temperature (Kathmandu Airport) | **+0.41 °C / decade** |
+| Total rise over 54 years (1971 → 2025) | **+2.2 °C** |
+| Mean of the last decade (vs 17.8 °C in 1971–1980) | **19.7 °C** |
+| Frost days per year, 1971–1980 → 2016–2025 | **11 → 0** |
+| Hot days (≥ 30 °C) per year, 1971–1980 → 2016–2025 | **13 → 76** |
+| Complete station-years analysed | **44** |
+| 2026 year-to-date (Jan 1 – Dec 4), against 44 prior years | **#5 of 45** |
 
 ### The long view: annual means
 
-![Annual mean temperatures around Lalitpur, 1971 to 2026](outputs/lalitpur/figures/temperature_series.png)
+![Annual mean temperatures around Lalitpur, 1971 to 2025](outputs/lalitpur/figures/temperature_series.png)
 
 <sub>Annual means of daily temperatures. The thick curves are LOESS smoothings that
 highlight the climate trend; the points are annual means.</sub>
 
-At Kathmandu Airport — the station with the longest record (1971→2026) — the annual
-mean temperature rises by **+0.42 °C per decade**, about **+2.3 °C** over the
+At Kathmandu Airport — the station with the longest record (1971→2025) — the annual
+mean temperature rises by **+0.41 °C per decade**, about **+2.2 °C** over the
 whole period. This site has no second station — Kathmandu Airport alone provides the temperature trend and the daily climatology.
 
 
 
-### 2026, against every year before it
+### This year, against every year before it
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1971–2025 mean, with 2026 highlighted](outputs/lalitpur/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 26</strong> —
-shown as its departure from the 1971–2025 mean (19.4 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Dec 4</strong> —
+shown as its departure from the 1971–2025 mean (19.3 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades.</sub>
 
-Measured like-for-like over Jan 1 – Nov 26, 2026 ranks **#5 of 45** at Kathmandu Airport (20.5 °C). The warmest such window on record remains 2024 (21.0 °C).
+Measured like-for-like over Jan 1 – Dec 4, 2026 ranks **#5 of 45** at Kathmandu Airport (20.4 °C). The warmest such window on record remains 2024 (20.9 °C).
 
 > [!NOTE]
-> 2026 is Kathmandu Airport's most recent complete year — this export has no 2027 data yet, so it is plotted as a solid point like every other complete year, not as a hollow "to date" marker.
+> A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
 
 ### Every year, day by day
 
 ![Daily temperature climatology, every year January to December, hot years red and cold years blue](outputs/lalitpur/figures/temperature_climatology.png)
 
 <sub>Each thin line is a single year’s daily mean temperature from January to December
-(1971–2026, 55 years), smoothed with a centred
+(1971–2025, 54 years), smoothed with a centred
 <strong>3-day rolling mean</strong> (each day = the average of itself
 ±1 day) to tame day-to-day jitter while keeping the shape. The dark line
-is the long-term daily normal; the bold red line is <strong>2026</strong>.
+is the long-term daily normal; the bold red line is <strong>2026 so far</strong>.
 Years whose smoothed daily mean ever rose above <strong>+27 °C</strong> are
 highlighted in red and labelled; years that ever fell below
 <strong>+7 °C</strong> in blue.</sub>
@@ -1432,6 +1433,7 @@ At Kathmandu Airport the all-time cold (2013-01-10) postdates the all-time heat 
 
 | Year | Min (TN) | Max (TX) | Mean |
 |---|---:|---:|---:|
+| 2016 | 13.2 | 26.4 | **19.8** |
 | 2017 | 13.1 | 26.3 | **19.7** |
 | 2018 | 12.7 | 25.8 | **19.2** |
 | 2019 | 13.0 | 25.8 | **19.4** |
@@ -1441,14 +1443,14 @@ At Kathmandu Airport the all-time cold (2013-01-10) postdates the all-time heat 
 | 2023 | 13.5 | 26.3 | **19.9** |
 | 2024 | 13.9 | 26.5 | **20.2** |
 | 2025 | 14.1 | 26.1 | **20.1** |
-| 2026 | 14.4 | 26.6 | **20.5** |
+| 2026 *(to date)* | 14.3 | 26.5 | **20.4** |
 
 ### Frost days down, hot days up
 
 A degree of warming is abstract; a count of days is not. Kathmandu Airport’s first
-complete decade (1971–1980) against its last (2017–2026):
+complete decade (1971–1980) against its last (2016–2025):
 
-| Threshold days per year | 1971–1980 | 2017–2026 |
+| Threshold days per year | 1971–1980 | 2016–2025 |
 |---|---:|---:|
 | Frost days (min < 0 °C) | 11 | **0** |
 | Hot days (max ≥ 30 °C) | 13 | **76** |
@@ -1513,7 +1515,7 @@ the early 20th century, daily minimum, maximum and mean temperatures have all ri
 | Frost days per year, 1915–1924 → 2016–2025 | **12 → 0** |
 | Hot days (≥ 30 °C) per year, 1915–1924 → 2016–2025 | **40 → 92** |
 | Complete station-years analysed | **121** |
-| 2026 year-to-date (Jan 1 – Sep 30), against 100 prior years | **#6 of 101** |
+| 2026 year-to-date (Jan 1 – Oct 31), against 98 prior years | **#4 of 99** |
 
 ### The long view: annual means
 
@@ -1532,12 +1534,12 @@ whole period. The local John Wayne Airport station only covers 2000→2025. Its 
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1915–2025 mean, with 2026 highlighted](outputs/irvine/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Sep 30</strong> —
-shown as its departure from the 1915–2025 mean (17.8 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Oct 31</strong> —
+shown as its departure from the 1915–2025 mean (17.9 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades.</sub>
 
-Measured like-for-like over Jan 1 – Sep 30, 2026 ranks **#6 of 101** at Irvine (20.7 °C). The warmest such window on record remains 2014 (21.4 °C).
+Measured like-for-like over Jan 1 – Oct 31, 2026 ranks **#4 of 99** at Irvine (20.9 °C). The warmest such window on record remains 2014 (21.6 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -1592,7 +1594,7 @@ At Irvine, the all-time heat (2018-07-06) postdates the all-time cold (1937-01-2
 | 2023 | 11.4 | 23.1 | **17.3** |
 | 2024 | 12.9 | 24.9 | **18.9** |
 | 2025 | 12.9 | 24.7 | **18.8** |
-| 2026 *(to date)* | 14.6 | 26.7 | **20.7** |
+| 2026 *(to date)* | 14.9 | 27.0 | **20.9** |
 
 ### Frost days down, hot days up
 
@@ -1664,7 +1666,7 @@ the mid-20th century, daily minimum, maximum and mean temperatures have all rise
 | Frost days per year, 1932–1941 → 2016–2025 | **120 → 79** |
 | Hot days (≥ 30 °C) per year, 1932–1941 → 2016–2025 | **92 → 106** |
 | Complete station-years analysed | **124** |
-| 2026 year-to-date (Jan 1 – Nov 15), against 94 prior years | **#1 of 95 — record** |
+| 2026 year-to-date (Jan 1 – Nov 22), against 94 prior years | **#1 of 95 — record** |
 
 ### The long view: annual means
 
@@ -1683,12 +1685,12 @@ whole period. The local Albuquerque Foothills NE station only covers 1992→2025
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1932–2025 mean, with 2026 the largest bar](outputs/albuquerque/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 15</strong> —
-shown as its departure from the 1932–2025 mean (15.5 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 22</strong> —
+shown as its departure from the 1932–2025 mean (15.3 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades — and 2026 is the tallest of all.</sub>
 
-Measured like-for-like, **2026 is the warmest Jan 1 – Nov 15 in 95 years** at Albuquerque Airport: **18.5 °C** — +1.4 °C above the previous record (2025, 17.1 °C) and **+3.0 °C above the 1932–2025 mean** (15.5 °C).
+Measured like-for-like, **2026 is the warmest Jan 1 – Nov 22 in 95 years** at Albuquerque Airport: **18.2 °C** — +1.3 °C above the previous record (2025, 16.9 °C) and **+2.9 °C above the 1932–2025 mean** (15.3 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -1743,7 +1745,7 @@ At Albuquerque Airport, the all-time heat (1994-06-26) postdates the all-time co
 | 2023 | 8.3 | 21.9 | **15.1** |
 | 2024 | 8.5 | 22.7 | **15.6** |
 | 2025 | 9.0 | 23.0 | **16.0** |
-| 2026 *(to date)* | 11.5 | 25.5 | **18.5** |
+| 2026 *(to date)* | 11.3 | 25.2 | **18.2** |
 
 ### Frost days down, hot days up
 
@@ -1815,7 +1817,7 @@ the late 19th century, daily minimum, maximum and mean temperatures have all ris
 | Frost days per year, 1874–1883 → 2016–2025 | **150 → 157** |
 | Hot days (≥ 30 °C) per year, 1874–1883 → 2016–2025 | **25 → 59** |
 | Complete station-years analysed | **182** |
-| 2026 year-to-date (Jan 1 – Aug 31), against 144 prior years | **#1 of 145 — record** |
+| 2026 year-to-date (Jan 1 – Oct 24), against 142 prior years | **#1 of 143 — record** |
 
 ### The long view: annual means
 
@@ -1834,12 +1836,12 @@ One caveat specific to this station: its daily minima have *fallen* (-0.10 °C/d
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1874–2025 mean, with 2026 the largest bar](outputs/santafe/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Aug 31</strong> —
-shown as its departure from the 1874–2025 mean (11.0 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Oct 24</strong> —
+shown as its departure from the 1874–2025 mean (11.6 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades — and 2026 is the tallest of all.</sub>
 
-Measured like-for-like, **2026 is the warmest Jan 1 – Aug 31 in 145 years** at Santa Fe: **14.3 °C** — +0.7 °C above the previous record (1879, 13.6 °C) and **+3.4 °C above the 1874–2025 mean** (11.0 °C).
+Measured like-for-like, **2026 is the warmest Jan 1 – Oct 24 in 143 years** at Santa Fe: **14.8 °C** — +0.9 °C above the previous record (1879, 13.9 °C) and **+3.3 °C above the 1874–2025 mean** (11.6 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -1894,7 +1896,7 @@ At Santa Fe the all-time cold (2011-02-03) postdates the all-time heat (1994-06-
 | 2023 | 2.1 | 18.5 | **10.3** |
 | 2024 | 2.5 | 19.9 | **11.2** |
 | 2025 | 2.8 | 20.2 | **11.5** |
-| 2026 *(to date)* | 5.0 | 23.7 | **14.3** |
+| 2026 *(to date)* | 5.8 | 23.9 | **14.8** |
 
 ### Frost days up, hot days up
 
@@ -1966,7 +1968,7 @@ the mid-19th century, daily minimum, maximum and mean temperatures have all rise
 | Frost days per year, 1841–1850 → 2016–2025 | **144 → 99** |
 | Hot days (≥ 30 °C) per year, 1841–1850 → 2016–2025 | **5 → 17** |
 | Complete station-years analysed | **271** |
-| 2026 year-to-date (Jan 1 – Nov 15), against 185 prior years | **#20 of 186** |
+| 2026 year-to-date (Jan 1 – Nov 26), against 185 prior years | **#14 of 186** |
 
 ### The long view: annual means
 
@@ -1985,12 +1987,12 @@ whole period. The local Toronto Pearson Airport station only covers 1938→2025.
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1841–2025 mean, with 2026 highlighted](outputs/toronto/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 15</strong> —
-shown as its departure from the 1841–2025 mean (9.5 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 26</strong> —
+shown as its departure from the 1841–2025 mean (9.3 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades.</sub>
 
-Measured like-for-like over Jan 1 – Nov 15, 2026 ranks **#20 of 186** at Toronto (11.4 °C). The warmest such window on record remains 2024 (12.6 °C).
+Measured like-for-like over Jan 1 – Nov 26, 2026 ranks **#14 of 186** at Toronto (11.2 °C). The warmest such window on record remains 2024 (12.4 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -2045,7 +2047,7 @@ At Toronto, the all-time heat (1936-07-08) postdates the all-time cold (1859-01-
 | 2023 | 7.2 | 14.5 | **10.9** |
 | 2024 | 7.6 | 15.0 | **11.3** |
 | 2025 | 5.9 | 13.8 | **9.9** |
-| 2026 *(to date)* | 7.2 | 15.5 | **11.4** |
+| 2026 *(to date)* | 7.1 | 15.4 | **11.2** |
 
 ### Frost days down, hot days up
 
@@ -2117,7 +2119,7 @@ the late 19th century, daily minimum, maximum and mean temperatures have all ris
 | Frost days per year, 1885–1894 → 2016–2025 | **131 → 110** |
 | Hot days (≥ 30 °C) per year, 1885–1894 → 2016–2025 | **10 → 29** |
 | Complete station-years analysed | **229** |
-| 2026 year-to-date (Jan 1 – Nov 15), against 140 prior years | **#14 of 141** |
+| 2026 year-to-date (Jan 1 – Nov 27), against 140 prior years | **#13 of 141** |
 
 ### The long view: annual means
 
@@ -2136,12 +2138,12 @@ whole period. The local Logan Airport station only covers 1936→2025. Its slope
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1886–2025 mean, with 2026 highlighted](outputs/boston/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 15</strong> —
-shown as its departure from the 1886–2025 mean (10.5 °C): red above, blue
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 27</strong> —
+shown as its departure from the 1886–2025 mean (10.2 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades.</sub>
 
-Measured like-for-like over Jan 1 – Nov 15, 2026 ranks **#14 of 141** at Blue Hill Observatory (11.7 °C). The warmest such window on record remains 2010 (13.1 °C).
+Measured like-for-like over Jan 1 – Nov 27, 2026 ranks **#13 of 141** at Blue Hill Observatory (11.5 °C). The warmest such window on record remains 2010 (12.9 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -2196,7 +2198,7 @@ At Blue Hill Observatory, the all-time heat (1949-08-10) postdates the all-time 
 | 2023 | 6.6 | 15.8 | **11.2** |
 | 2024 | 6.3 | 15.9 | **11.1** |
 | 2025 | 5.4 | 15.1 | **10.3** |
-| 2026 *(to date)* | 6.7 | 16.7 | **11.7** |
+| 2026 *(to date)* | 6.5 | 16.6 | **11.5** |
 
 ### Frost days down, hot days up
 
@@ -2268,7 +2270,7 @@ the mid-20th century, daily minimum, maximum and mean temperatures have all rise
 | Frost days per year, 1950–1959 → 2016–2025 | **0 → 0** |
 | Hot days (≥ 30 °C) per year, 1950–1959 → 2016–2025 | **42 → 175** |
 | Complete station-years analysed | **76** |
-| 2026 year-to-date (Jan 1 – Nov 15), against 83 prior years | **#17 of 84** |
+| 2026 year-to-date (Jan 1 – Nov 22), against 83 prior years | **#16 of 84** |
 
 ### The long view: annual means
 
@@ -2287,12 +2289,12 @@ whole period. Honolulu-Moanalua carries no temperature record; Honolulu Airport 
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1941–2025 mean, with 2026 highlighted](outputs/honolulu/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 15</strong> —
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 22</strong> —
 shown as its departure from the 1941–2025 mean (25.4 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades.</sub>
 
-Measured like-for-like over Jan 1 – Nov 15, 2026 ranks **#17 of 84** at Honolulu Airport (25.9 °C). The warmest such window on record remains 2025 (26.5 °C).
+Measured like-for-like over Jan 1 – Nov 22, 2026 ranks **#16 of 84** at Honolulu Airport (25.9 °C). The warmest such window on record remains 2025 (26.5 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
@@ -2417,7 +2419,7 @@ the mid-20th century, daily minimum, maximum and mean temperatures have all rise
 | Frost days per year, 1951–1960 → 2016–2025 | **0 → 0** |
 | Hot days (≥ 30 °C) per year, 1951–1960 → 2016–2025 | **32 → 74** |
 | Complete station-years analysed | **137** |
-| 2026 year-to-date (Jan 1 – Nov 25), against 75 prior years | **#7 of 76** |
+| 2026 year-to-date (Jan 1 – Dec 3), against 75 prior years | **#7 of 76** |
 
 ### The long view: annual means
 
@@ -2436,12 +2438,12 @@ whole period. The local Nouméa-Magenta station only covers 1964→2025. Its slo
 
 ![Per-year mean over the same Jan-to-cutoff window, as a departure from the 1951–2025 mean, with 2026 highlighted](outputs/noumea/figures/temperature_ytd.png)
 
-<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Nov 25</strong> —
+<sub>Each bar is a year’s mean over the <em>same window</em> — <strong>Jan 1 – Dec 3</strong> —
 shown as its departure from the 1951–2025 mean (23.2 °C): red above, blue
 below. Holding the part-of-year identical is what makes one year comparable with another. The bars swing from blue to red over
 the decades.</sub>
 
-Measured like-for-like over Jan 1 – Nov 25, 2026 ranks **#7 of 76** at Nouméa (24.1 °C). The warmest such window on record remains 2022 (24.7 °C).
+Measured like-for-like over Jan 1 – Dec 3, 2026 ranks **#7 of 76** at Nouméa (24.1 °C). The warmest such window on record remains 2025 (24.7 °C).
 
 > [!NOTE]
 > A part-year mean cannot be compared with other years' full-year means. That is why 2026 appears on the long-view chart above only as a marked, hollow "to date" point — a part-year mean on an axis of full-year means — while its like-for-like standing is the chart here.
