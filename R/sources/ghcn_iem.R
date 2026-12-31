@@ -99,7 +99,10 @@ ghcn_iem_read_ghcn <- ghcn_read
 # ---- Iowa Environmental Mesonet (daily summary from METAR) -------------------
 # The daily.py service returns a precomputed daily summary; we take only
 # max_temp_f / min_temp_f (F -> C) and ignore its precip, which METAR does not
-# measure reliably here. `end` is stamped to today by prepare_data().
+# measure reliably here. The filename carries the pull date (`today`, from
+# prepare_data()), but the request stops the day before: today's row is a
+# summary of a day still in progress, and on Dec 31 it would make the year
+# look complete (see year_open() in R/01_plot.R).
 ghcn_iem_iem_files <- function(raw_dir, station, start)
   list.files(raw_dir, sprintf("^iem_%s_%s_to_.*\\.csv$", station, start), full.names = TRUE)
 
@@ -107,7 +110,7 @@ ghcn_iem_fetch_iem <- function(raw_dir, network, station, start, today) {
   dest <- file.path(raw_dir, sprintf("iem_%s_%s_to_%s.csv", station, start, today))
   if (!file.exists(dest)) {
     s <- as.integer(unlist(strsplit(start, "-")))   # "YYYY-MM-DD"
-    e <- as.integer(unlist(strsplit(today, "-")))
+    e <- as.integer(unlist(strsplit(format(as.Date(today) - 1), "-")))
     url <- sprintf(
       paste0("https://mesonet.agron.iastate.edu/cgi-bin/request/daily.py",
              "?network=%s&stations=%s&year1=%d&month1=%d&day1=%d",
